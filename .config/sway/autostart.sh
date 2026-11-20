@@ -74,7 +74,9 @@ WATCHDOG_PID=$!
 disown
 
 # 1. Apps placed by assign rules in workspaces.conf.
-alacritty &
+alacritty --class control --working-directory "$HOME/github/house-of-control" -e env -u AUTO_ZELLIJ zsh -ic 'exec claude --effort=xhigh --model=opus -n control \
+  --plugin-dir "$HOME/github/andreaswilson-visma/claude-config/claude/mods/control-board" /control' &
+alacritty --class work -e env -u AUTO_ZELLIJ zsh -ic 'exec zellij attach -c work' &
 evolution &
 slack --ozone-platform-hint=auto --enable-features=WaylandWindowDecorations &
 spotify --enable-features=UseOzonePlatform,WaylandWindowDecorations --ozone-platform=wayland &
