@@ -77,7 +77,7 @@ disown
 alacritty &
 evolution &
 slack --ozone-platform-hint=auto --enable-features=WaylandWindowDecorations &
-spotify &
+spotify --enable-features=UseOzonePlatform,WaylandWindowDecorations --ozone-platform=wayland &
 1password &
 (
   wait_1password_window || exit 0
