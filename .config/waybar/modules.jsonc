@@ -27,7 +27,7 @@
     "tooltip-format-wifi": "{essid}\n{ipaddr}/{cidr}\n{frequency} MHz · {signaldBm} dBm",
     "tooltip-format-ethernet": "{ifname}\n{ipaddr}/{cidr}",
     "tooltip-format-disconnected": "Disconnected",
-    "on-click": "nm-connection-editor",
+    "on-click": "alacritty --class nmtui -e nmtui",
   },
   "clock": {
     // "format": "{:%H:%M}",
