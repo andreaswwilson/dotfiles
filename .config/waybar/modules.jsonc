@@ -27,7 +27,7 @@
     "tooltip-format-wifi": "{essid}\n{ipaddr}/{cidr}\n{frequency} MHz · {signaldBm} dBm",
     "tooltip-format-ethernet": "{ifname}\n{ipaddr}/{cidr}",
     "tooltip-format-disconnected": "Disconnected",
-    "on-click": "alacritty --class nmtui -e nmtui",
+    "on-click": "XDG_CURRENT_DESKTOP=GNOME gnome-control-center wifi",
   },
   "clock": {
     // "format": "{:%H:%M}",

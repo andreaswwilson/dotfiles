@@ -33,7 +33,8 @@ sudo dnf copr enable frodo/zellij -y
 sudo dnf install -y git gh neovim google-chrome-stable stow 1password 1password-cli zsh go lsd fd ripgrep \
   fzf atuin zoxide starship pass ghostty bat lazygit zellij \
   docker-ce docker-ce-cli docker-ce-rootless-extras containerd.io docker-buildx-plugin docker-compose-plugin \
-  ansible nss-tools kubectl helm tofu pre-commit cargo wtype NetworkManager-tui
+  ansible nss-tools kubectl helm tofu pre-commit cargo wtype
+sudo dnf install -y --setopt=install_weak_deps=False gnome-control-center
 if rpm -q moby-engine-nano moby-filesystem >/dev/null 2>&1; then
   sudo dnf remove -y moby-engine-nano moby-filesystem
 fi
