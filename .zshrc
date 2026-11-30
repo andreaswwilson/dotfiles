@@ -53,6 +53,7 @@ alias cat="bat --style=header-filename"
 alias k="kubectl"
 alias claude="claude --effort=xhigh --model=opus"
 alias claude-haiku="command claude --model=haiku --effort=medium"
+alias claude-sonnet="command claude --model=sonnet --effort=high"
 alias codex="codex --profile agent-routing --model gpt-5.6-sol -c model_reasoning_effort=medium"
 alias c="cloudctl"
 
