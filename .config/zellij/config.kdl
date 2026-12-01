@@ -16,4 +16,7 @@ keybinds {
         unbind "Alt Up"
         unbind "Alt Down"
     }
+    tab {
+        bind "n" { NewTab { cwd "/home/andreas.wilson/github/house-of-control"; }; SwitchToMode "Normal"; }
+    }
 }
