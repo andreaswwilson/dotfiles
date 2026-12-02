@@ -76,9 +76,7 @@ disown
 # 1. Apps placed by assign rules in workspaces.conf.
 ~/.config/sway/focus-or-launch.sh control &
 ~/.config/sway/focus-or-launch.sh work &
-evolution &
 slack --ozone-platform-hint=auto --enable-features=WaylandWindowDecorations &
-spotify --enable-features=UseOzonePlatform,WaylandWindowDecorations --ozone-platform=wayland &
 1password &
 (
   wait_1password_window || exit 0

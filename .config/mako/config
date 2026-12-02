@@ -16,9 +16,6 @@ text-color=#e0def4
 border-color=#c4a7e7
 icon-path=/usr/share/icons/hicolor
 
-[app-name=evolution-alarm-notify]
-default-timeout=0
-
 [urgency=low]
 background-color=#1f1d2e
 text-color=#6e6a86
