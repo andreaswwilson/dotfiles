@@ -2,16 +2,17 @@
 
 ## Commits and pushes
 
-This repo belongs to the private GitHub account. Switch `gh` to it before committing or
-pushing here, and switch back afterwards:
+This repo belongs to the private GitHub account (`andreaswwilson`), while the machine's
+active `gh` account is a work account. Use `./scripts/gh` instead of `gh`; it runs as the
+private account. `git push` needs the private account too:
 
 ```sh
-gh auth switch --user andreaswwilson       # before
-gh auth switch --user andreaswilson-visma  # after
+git config --local --add credential.https://github.com.helper ''
+git config --local --add credential.https://github.com.helper '!f() { GH_TOKEN="$(gh auth token --user andreaswwilson)" gh auth git-credential "$@"; }; f'
 ```
 
 Leave the git identity alone. `.git/config` already pins `andreasw@gmail.com` for this
-repo, and `gh auth switch` moves credentials, not commit authorship.
+repo.
 
 ## Branching
 

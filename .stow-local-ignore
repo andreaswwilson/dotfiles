@@ -7,6 +7,7 @@
 ^/setup
 ^/\.zshrc\.bak
 ^/AGENTS.md
+^/scripts
 
 # Per-machine Claude state dir (live session data, not shared)
 ^/\.claude

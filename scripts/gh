@@ -1,0 +1,2 @@
+#!/bin/sh
+GH_TOKEN="$(gh auth token --user andreaswwilson)" exec gh "$@"
